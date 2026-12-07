@@ -13,6 +13,39 @@ Photographs, newest first — Baltimore and wherever I travel.
 Shot on a Sony A7C II with a Zeiss 35mm lens.
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026" %}
+  </div>
+</div>
+<div class="row">
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-2.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (2/8)" %}
+  </div>
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-3.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (3/8)" %}
+  </div>
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-4.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (4/8)" %}
+  </div>
+</div>
+<div class="row">
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-5.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (5/8)" %}
+  </div>
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-6.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (6/8)" %}
+  </div>
+  <div class="col-sm-4 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-7.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (7/8)" %}
+  </div>
+</div>
+<div class="row">
+  <div class="col-sm-6 mt-2 mt-md-0">
+    {% include figure.liquid path="assets/img/photography/michigan-01-8.jpg" class="img-fluid" zoomable=true alt="Ann Arbor, Michigan — Dec 2026 (8/8)" %}
+  </div>
+</div>
+<div style="margin-top:2rem"></div>
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
     {% include figure.liquid path="assets/img/photography/california-01.jpg" class="img-fluid" zoomable=true alt="Irvine, California — Oct 2026" %}
   </div>
 </div>
